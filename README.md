@@ -69,6 +69,18 @@ From a run on the provided `data/news.csv`:
 
 ![Dashboard](screenshots/dashboard.png)
 
+### Bar Chart
+![Bar Chart](screenshots/bar_graph.png)
+
+### Pie Chart
+![Pie Chart](screenshots/pie_chart.png)
+
+### Line Chart
+![Line Chart](screenshots/line_graph.png)
+
+### Word Cloud
+![Word Cloud](screenshots/word_cloud.png)
+
 ## 10. How to Run the Project
 1. Open a terminal in the project root:
    - `cd d:\\Internships\\SYSTech Solutions\\Project 3\\news_nlp_project`
